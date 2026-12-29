@@ -399,7 +399,7 @@ function Hero({ onNav }) {
             <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-full p-1 bg-gradient-to-br from-blue-500 via-fuchsia-500 to-purple-500 animate-gradient-x">
               <div className="w-full h-full rounded-full overflow-hidden bg-slate-900 grid place-items-center relative">
                 
-<img src="/profile.jpg" alt="Hastin Magimai J" className="w-full h-full object-cover" />
+<img src="/profile.jpg.jpeg" alt="Hastin Magimai J" className="w-full h-full object-cover" />
 
                 <div className="absolute inset-0 rounded-full ring-1 ring-white/10" />
               </div>
